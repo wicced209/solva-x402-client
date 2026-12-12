@@ -1,0 +1,11 @@
+SOLVA x402 client example
+Copyright 2026 Jesse Armando Martinez Junior
+
+Licensed under the Apache License, Version 2.0. This license grants no
+trademark rights (Apache-2.0 section 6): SOLVA, Jesse AI, and CRSMCPAI
+names and marks are reserved. Forks must not present as official.
+
+Scope: this repository is a client example only. It contains no CRSMCPAI
+core source, no Jesse AI source, no ledger, no keys, and no owner
+machinery. The SOLVA Agent API itself is a hosted service; using it is
+governed by its published terms.

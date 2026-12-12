@@ -1,0 +1,47 @@
+{
+  "repo": "solva-x402-client",
+  "generated": "2026-12-11",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha3_512": "cacdb3350627166f556d5b129a58c3a7da664152af3a79df54bfef0594cf1df55f97024c2aa444fc655bb66f4d0cf5623004b239555950b91db3cbc159c3985b"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 524,
+      "sha3_512": "2010635ea3d05d1426c7aba02b7168fda0631f4c020a388a419e538e7b5a5860f74ef87af6ceebf93b746b2efd687adac5193f05f7a91a3deca4a1f743d0b847"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2445,
+      "sha3_512": "1945fdbeb06ea042e5af96177dd261c0fc3f678d32879cd028c04365d1e4975426f641e69de9888ee6dc121b9de278678fd5478de2847cc8013562365a4a404d"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 504,
+      "sha3_512": "f3fa96abd40f9c2666215eed8a18fec35ec367e7bdfdd5fd5b791d6754de186fb987b5ef73bd2865079b805aa7bb1b1306eb64e39a53de22a38f6a8dc7c2bfaa"
+    },
+    {
+      "path": "python/solva_x402_client.py",
+      "bytes": 5341,
+      "sha3_512": "67a20eefb11457350401e8ce99330dc7b62fcb163e633f07c7f9919b8c3659a60dd0d1d5b37a585478bc01c89032b9b2c0175069aaee3352ae0150ea6398de1e"
+    },
+    {
+      "path": "python/__pycache__/solva_x402_client.cpython-312.pyc",
+      "bytes": 8601,
+      "sha3_512": "0bbeca4183ee926ecb91906526dc8d49b3fcbff4360e1cc6a7e62f2ff0f7b39c3021495dd2fa5c97ef2b9eb4ed11295bb19a2c1b41a96af4cb1c1b932d6ea2a1"
+    },
+    {
+      "path": "js/solva-x402-client.mjs",
+      "bytes": 3320,
+      "sha3_512": "41799e28d6b0e6be146645bc62f0fb2d354815b6973694a9bf76c9229e450342083c131a6ea5d8dfd61132b2eea020c519224845470a9ca074f8315bd1cbf9b2"
+    },
+    {
+      "path": "tests/test_client.py",
+      "bytes": 1229,
+      "sha3_512": "0dc32394f9b8b9a9b51552d96bf59fa660a59e728f019b5cb4d792e8f7c337b840fc566ca0cc966614ba3c68625e01c8a8b70d03c30bc4ff6763c96e28f957d1"
+    }
+  ],
+  "manifest_sha3_512": "46cb96e22ec05b7c4654be6254102f854ffc7f5ab5b13a6883450df9d1a047e7b50a7db711208e97d1df72755ef31736745f162962bf44add8d48f144290a2b6"
+}
